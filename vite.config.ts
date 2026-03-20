@@ -249,6 +249,6 @@ function googleMapsImportPlugin(): Plugin {
 }
 
 export default defineConfig({
-  base: '/studio/playground/sophies-choice/',
+  base: '/sophies-choice/',
   plugins: [react(), tailwindcss(), googleMapsImportPlugin()],
 })
